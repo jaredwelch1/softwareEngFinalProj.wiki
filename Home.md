@@ -1,0 +1,22 @@
+#4050 Group Project Wiki
+
+The goal for this project is to simulate a real world software development life cycle in a classroom setting. We are developing a way to store and interact with Datasets and SNC files in a User-Friendly way. 
+
+##Requirements Analysis 
+
+The purpose of this piece of the project is to organize and detail the requirements necessary for the software application. 
+
+[Link to comprehensive Requirements document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/requirementsAnalysis.pdf)
+
+The final document is a result of group efforts; a comprehensive folder for all the documents and work that were necessary for the completion of the requirements can be viewed in this [directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/requirements)
+
+##Sprints 
+Below are links to respective sprint directories, which contain all documents relevant to that sprint. Each sprint also has a sprint document, specifically over viewing that sprint and the process of its completion. Further, there is a log specifically dedicated to the original break down of the tasks, and recording any change of task delegation. 
+
+###**sprint 1**
+
+[Sprint document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/sprint1Doc.md)
+
+[Sprint Directory](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1)
+
+[Task log](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/backlog.md)
