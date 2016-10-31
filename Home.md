@@ -16,7 +16,9 @@ Below are links to respective sprint directories, which contain all documents re
 ###**sprint 1**
 
 [Sprint document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/sprint1Doc.md)
+- This details the planning and serves as a formal document outlining and allowing easy access to changes and work done this sprint
 
 [Sprint Directory](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1)
 
 [Task log](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/backlog.md)
+- More thorough tracking of individual tasks and how they developed throughout the sprint, more explanation to the nature of each task than the sprint document itself, use this if wanting more information about the purpose of each task
