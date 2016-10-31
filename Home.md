@@ -14,6 +14,7 @@ The final document is a result of group efforts; a comprehensive folder for all 
 Below are links to respective sprint directories, which contain all documents relevant to that sprint. Each sprint also has a sprint document, specifically over viewing that sprint and the process of its completion. Further, there is a log specifically dedicated to the original break down of the tasks, and recording any change of task delegation. 
 
 **General Workflow for each sprint**
+
 Each sprint can be broken down into a few parts: 
 * a sprint meeting, which allows for discussion of upcoming tasks, organization of questions and requirements for the sprint
 * development, which includes all formal task completion and submission to the project repository
