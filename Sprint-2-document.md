@@ -23,6 +23,31 @@ link to repo: https://github.com/jaredwelch1/softwareEngFinalProj/
 	
 	* finish requirements analysis
 
+###In case there is any confusion about where each piece of the sprint is present, here is a list, taken from the sprint document itself, of what is being asked for and where the work associated is within the task list.
+
+- Have all insert, update and delete queries required for your application written. They should be separate files in your github REPO under a directory called "DML"
+
+     We have tasks for each query below,
+
+     We have a task dedicated to creating the directory asked for.
+
+- Stub calls for all elements of UI
+
+     According to what we were told in class when we asked, this task equivalent for this year's project is to simply        create the skeleton for each page and have a place for where the eventual UI elements will go. We have a task for that, called stub calls. 
+
+- Begin UI elements for organization 
+
+     This task seems very similar to what we were told to do with stub calls, however, we still have a separate task for it and details with it, based on our interpretation on what might be different from stub calls
+
+- Management of Users / Roles
+
+     Task for this as well, manage users/roles
+
+- Link to Sprint 1 information
+
+     I am not sure what sprint 1 information was exactly asked for, but we have a task for fixing our requirements analysis and we also have a link to the feedback that we were given from sprint 1, converted to a markdown format for reference. 
+
+
 ###TASKS 
 
 - [ ] insert queries
@@ -71,4 +96,6 @@ Jared
 	* Create document that outlines what users our system has and their access
 		
 	* Maybe begin log in and log out? Might not need for this sprint
+
+- [ ] link to sprint 1 feedback (Jared)
 	
