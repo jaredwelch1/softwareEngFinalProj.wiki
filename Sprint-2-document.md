@@ -33,9 +33,11 @@ link to repo: https://github.com/jaredwelch1/softwareEngFinalProj/
 
 - [x] update directories - Created a DML directory for our query files
 
-        [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
+[DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
 
-	Jared 
+[Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/6671d8252c8c1ee205010396a11abb0a77301952)
+
+Jared 
 
 - [x] link to requirements feedback
 
