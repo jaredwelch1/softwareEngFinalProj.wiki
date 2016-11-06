@@ -31,7 +31,9 @@ link to repo: https://github.com/jaredwelch1/softwareEngFinalProj/
 
 - [ ] delete queries
 
-- [ ] update directories
+- [x] update directories - Created a DML directory for our query files
+
+        [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
 
 	Jared 
 
