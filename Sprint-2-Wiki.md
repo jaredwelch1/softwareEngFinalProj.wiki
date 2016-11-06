@@ -17,4 +17,4 @@
 
 - Division of tasks
 
-###link to relevant sprint document:
+###[link to relevant sprint document](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-2-document)
