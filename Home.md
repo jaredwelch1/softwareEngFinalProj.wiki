@@ -43,3 +43,7 @@ Each sprint can be broken down into a few parts:
 
 [Task log](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/backlog.md)
 - More thorough tracking of individual tasks and how they developed throughout the sprint, more explanation to the nature of each task than the sprint document itself, use this if wanting more information about the purpose of each task
+
+###**Sprint 2**
+
+[Srint 2 wiki page](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-2-Wiki)
