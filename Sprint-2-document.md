@@ -72,9 +72,12 @@ Jared
 
 	Jared
 	
-- [ ] fix requirements analysis 
+- [x] fix requirements analysis 
 
-	Jared
+    [Link to new requirements](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/requirementsFull.pdf)
+
+    Jared
+
 - [ ] Create individual branch jbwy9b (Jared)
  
  Branch: https://github.com/jaredwelch1/softwareEngFinalProj/tree/jbwy9b
