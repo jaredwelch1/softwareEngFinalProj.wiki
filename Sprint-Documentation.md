@@ -216,3 +216,18 @@ Each sprint can be broken down into a few parts:
     * [Link](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-1-Feedback)
 
 - [ ] All feedback will need to be reflected in our backlog for the sprint (Jared)
+
+###Sprint 2 Backlog From previous sprints:
+
+This section is dedicated to the tasks that were inherited from the previous sprint. These tasks were addressed this sprint in order to maintain the project and address the areas that were lacking from the preceding sprints. 
+
+####Tasks
+
+- [ ] Fix tests
+
+- [ ] Fix ERD
+
+- [ ] Give access to the page prototypes that were designed in sprint1
+
+- [ ] Revisit database design 
+
