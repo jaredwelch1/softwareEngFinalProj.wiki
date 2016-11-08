@@ -159,7 +159,7 @@ Each sprint can be broken down into a few parts:
 	
 	* finish requirements analysis
 
-###In case there is any confusion about where each piece of the sprint is present, here is a list, taken from the sprint document itself, of what is being asked for and where the work associated is within the task list. There is a level of interpretation, so this is an attempt to demonstrate how we interpreted the requirements and tried to fill them to the best of our ability. 
+**In case there is any confusion about where each piece of the sprint is present, here is a list, taken from the sprint document itself, of what is being asked for and where the work associated is within the task list. There is a level of interpretation, so this is an attempt to demonstrate how we interpreted the requirements and tried to fill them to the best of our ability.**
 
 - Have all insert, update and delete queries required for your application written. They should be separate files in your github REPO under a directory called "DML"
 
