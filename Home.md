@@ -205,7 +205,7 @@ Each sprint can be broken down into a few parts:
 
 - [x] link to requirements feedback (Jared)
 
-	Put the feedback in a markdown file [here]	(https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint2/requirementsFeedback.md)
+	Put the feedback in a markdown file [here]	(https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-1-Feedback)
 
 	[Relevant commit to the repo](https://github.com/jaredwelch1/softwareEngFinalProj/commit/e51a2f54a9294bace16e574ceec806ccc2b8e98c)
 
