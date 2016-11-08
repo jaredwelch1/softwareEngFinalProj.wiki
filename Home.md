@@ -181,6 +181,8 @@ Each sprint can be broken down into a few parts:
 
      I am not sure what sprint 1 information was exactly asked for, but we have a task for fixing our requirements analysis and we also have a link to the feedback that we were given from sprint 1, converted to a markdown format for reference. 
 
+     We also have an area detailing tasks that we addressed in fixing sprint 1 issues that we were given feedback on, titled backlog for sprint 2.
+
 
 ####Sprint 2 Tasks 
 
@@ -190,27 +192,22 @@ Each sprint can be broken down into a few parts:
 
 - [ ] delete queries (Zach)
 
-- [x] update directories - Created a DML directory for our query files
+- [x] update directories - Created a DML directory for our query files (Jared)
 
     [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
 
     [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/6671d8252c8c1ee205010396a11abb0a77301952)
 
-Jared 
 
-- [x] link to requirements feedback
+- [x] link to requirements feedback (Jared)
 
 	Put the feedback in a markdown file [here]	(https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint2/requirementsFeedback.md)
 
 	[Relevant commit to the repo](https://github.com/jaredwelch1/softwareEngFinalProj/commit/e51a2f54a9294bace16e574ceec806ccc2b8e98c)
 
-	Jared
-	
-- [x] fix requirements analysis 
+- [x] fix requirements analysis (Jared)
 
     [Link to new requirements](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/requirementsFull.pdf)
-
-    Jared
 
 - [x] Create individual branch jbwy9b (Jared)
  
@@ -220,15 +217,13 @@ Jared
 	
 	Liz
 	
-- [ ] Begin organization of UI elements 
-	
+- [ ] Begin organization of UI elements (Geoff)
+
 	* This will require two things: 
 			* Make sure our page design doc reflects the overall lay out of each UI element that will be in place
 			* Make sure that the elements are described in detail with what their purpose is for a user
 
-- [ ] Manage users and roles
-
-	Andrew
+- [ ] Manage users and roles (Andrew)
 
 	* Create document that outlines what users our system has and their access
 		
