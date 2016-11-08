@@ -136,6 +136,8 @@ Each sprint can be broken down into a few parts:
 
 ###**Sprint 2**
 
+[link to sprint 2 wikipage detailing our sprint2 meeting.](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-2-Wiki)
+
 ###Task discussion from sprint meeting:
 
 * Requirements analysis fixes
