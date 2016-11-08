@@ -100,5 +100,5 @@ Jared
 		
 	* Maybe begin log in and log out? Might not need for this sprint
 
-- [ ] link to sprint 1 feedback (Jared)
+- [ ] link to sprint 1 feedback and update backlog with tasks from last sprint (Jared)
 	
