@@ -148,7 +148,6 @@ Each sprint can be broken down into a few parts:
 
 * Begin UI elements for organizations 
 	
-	~~Need clarity for this, maybe UI elements for our pages?~~
 	* document and explain how UI elements will be organized for pages
 
 * Management of users/roles 
