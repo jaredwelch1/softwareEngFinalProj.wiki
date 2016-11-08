@@ -50,11 +50,11 @@ link to repo: https://github.com/jaredwelch1/softwareEngFinalProj/
 
 ###TASKS 
 
-- [ ] insert queries
+- [ ] insert queries (Zach)
 
-- [ ] update queries 
+- [ ] update queries (Zach)
 
-- [ ] delete queries
+- [ ] delete queries (Zach)
 
 - [x] update directories - Created a DML directory for our query files
 
