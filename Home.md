@@ -34,7 +34,7 @@ Each sprint can be broken down into a few parts:
 * development, which includes all formal task completion and submission to the project repository
 * documentation, which includes documenting the completion of each task, summary and description where appropriate, and organizing the sprint document to provide easy access to the TAs and Professor to relevant information and code 
 
-###**sprint 1**
+###**Sprint 1**
 
 [Sprint document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/sprint1Doc.md)
 - This details the planning and serves as a formal document outlining and allowing easy access to changes and work done this sprint
