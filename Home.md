@@ -46,4 +46,4 @@ Each sprint can be broken down into a few parts:
 
 ###**Sprint 2**
 
-[Srint 2 wiki page](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-2-Wiki)
+[Sprint 2 wiki page](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-2-Wiki)
