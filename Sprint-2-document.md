@@ -78,7 +78,7 @@ Jared
 
     Jared
 
-- [ ] Create individual branch jbwy9b (Jared)
+- [x] Create individual branch jbwy9b (Jared)
  
  Branch: https://github.com/jaredwelch1/softwareEngFinalProj/tree/jbwy9b
 
