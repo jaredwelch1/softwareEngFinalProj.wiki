@@ -36,11 +36,6 @@ Each sprint can be broken down into a few parts:
 
 ###**Sprint 1**
 
-[Sprint document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/sprint1Doc.md)
-- This details the planning and serves as a formal document outlining and allowing easy access to changes and work done this sprint
-
-[Sprint Directory](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1)
-
 ####Task breakdown 
 - [x] Create wiki page [link](https://github.com/jaredwelch1/softwareEngFinalProj/wiki)
 
