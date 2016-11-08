@@ -100,5 +100,9 @@ Jared
 		
 	* Maybe begin log in and log out? Might not need for this sprint
 
-- [ ] link to sprint 1 feedback and update backlog with tasks from last sprint (Jared)
+- [x] link to sprint 1 feedback and update backlog with tasks from last sprint (Jared)
+
+    * [Link](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-1-Feedback)
+
+- [ ] All feedback will need to be reflected in our backlog for the sprint (Jared)
 	
