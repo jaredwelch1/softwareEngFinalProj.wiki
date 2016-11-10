@@ -217,7 +217,9 @@ Each sprint can be broken down into a few parts:
 
     * [Link](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-1-Feedback)
 
-- [ ] All feedback will need to be reflected in our backlog for the sprint (Jared)
+- [x] All feedback will need to be reflected in our backlog for the sprint (Jared)
+
+    * see below:
 
 ###Sprint 2 Backlog From previous sprints:
 
