@@ -229,6 +229,10 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Fix ERD
 
+    * Need to update User table fields
+
+    * Should double check all that each manifest includes, might need more information in that table
+
 - [ ] Give access to the page prototypes that were designed in sprint1
 
 - [ ] Revisit database design 
