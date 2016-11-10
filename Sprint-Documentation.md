@@ -202,8 +202,10 @@ Each sprint can be broken down into a few parts:
 - [ ] Begin organization of UI elements (Geoff)
 
 	* This will require two things: 
-			* Make sure our page design doc reflects the overall lay out of each UI element that will be in place
-			* Make sure that the elements are described in detail with what their purpose is for a user
+			
+            * Make sure our page design doc reflects the overall lay out of each UI element that will be in place
+
+            * Make sure that the elements are described in detail with what their purpose is for a user
 
 - [ ] Manage users and roles (Andrew)
 
