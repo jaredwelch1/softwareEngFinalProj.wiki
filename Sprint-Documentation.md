@@ -225,7 +225,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ####Tasks
 
-- [ ] Fix tests
+- [x] Fix test Document
 
     * Referring to the feedback received, our testing document has been updated. It can be viewed here:
 
