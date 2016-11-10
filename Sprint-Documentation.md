@@ -227,6 +227,16 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Fix tests
 
+    * Referring to the feedback received, our testing document has been updated. It can be viewed here:
+
+    [link to document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/UnitTesting.md)
+
+    [commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4a914c6b050fc3297bfcaa20f5c7e5dab845b138)
+
+    [commit 2](https://github.com/jaredwelch1/softwareEngFinalProj/commit/b146618fee84c461c1a3702e43bb739e9e4abad9)
+
+    [merge branch to master](https://github.com/jaredwelch1/softwareEngFinalProj/commit/597e2bd34a8079c22512316f6942c3945fb47f03)
+
 - [ ] Fix ERD
 
     * Need to update User table fields
