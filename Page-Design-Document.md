@@ -16,6 +16,8 @@ Unique buttons included:
 	
 	This button will allow a user to save their changes to the manifest they are editing (saving new changes would be the same as saving changes to an existing one, as upon creating a new manifest, it would be implied that you are now adding changes to an existing manifest that has no content, more details to be worked out probably upon actual implementation)
 
+![create/edit page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/images/ManifestEditor.png)
+
 ###Basic login page/Home page
 
 This page will be used to prompt a user for log in before allowing them to continue on to viewing and editing manifests. We are still considering whether any further access to the site will be allowed without any login. It is possible viewing other may be possible without an account if that feature seems important, but for now, all users must log in before accessing the other pages. 
@@ -32,6 +34,8 @@ Unique Buttons Included:
 	
 	When pressed, either redirect or display page for a user to create an account. Account creation has not been decided if it will be a separate page, or a simple pop up or display for a user. An admin code can optionally be supplied, and if code is correct, created account will have admin status. 
 
+![Login page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/images/WelcomePage-login.png)
+
 ###Search/Browse Manifests
 
 This page will be dedicated to finding a specific manifest of the users choice. It is possible that all manifests will be displayed as a default, sorted by name, before any user interaction with page. However, this detail will be more important when implementation begins, so this may change. A user will have the ability to search available manifests by keyword.
@@ -47,7 +51,9 @@ Unique buttons
 	
 	Even we so choose, these buttons will allow user control of how displayed manifests are sorted, name, date, author(s), etc
 
-###User Manifests/Author manifests 
+
+
+###User Manifests/Author manifests (**OPTIONAL - NOT A REQUIREMENT**)
 
 This page will be dedicated to viewing all manifests tied to that users account (tied to an account would be based on authorship).
 
@@ -69,6 +75,8 @@ Unique Buttons:
 	
 	Button that will redirect user to edit page for that manifest 
 
+![manifest viewer](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/images/ManifestViewer.png)
+
 ###User Account Information
 
 This page will allow user to update their account information. For the scope of this project, this will only include changing their password if they desire, and adding a first and last name. Page will display current username and not much else. If time allows, will have more information unique to that user such as email, birthday, etc. 
@@ -78,3 +86,5 @@ Unique Buttons
 * Change password
 
 	clicking will create pop up or redirect to allow user to confirm their existing password and supply a new one if old password is correct. 
+
+![account info](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/requirements/images/UserAccountInfo.png)
