@@ -247,7 +247,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * Should double check all that each manifest includes, might need more information in that table
 
-- [ ] Give access to the page prototypes that were designed in sprint1
+- [x] Give access to the page prototypes that were designed in sprint1
 
      * We have a wiki page dedicated to discussing our page design, with images embedded within it here:
      
