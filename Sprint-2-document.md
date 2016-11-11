@@ -84,15 +84,15 @@ Jared
 
 - [ ] Stub calls (in our case, we just need to organize the pages, and create space for the calls that will be used within those pages)
 	
-	Liz
+	Liz branch: https://github.com/jaredwelch1/softwareEngFinalProj/tree/sprint2-erbmt9-UI-development
 	
 - [ ] Begin organization of UI elements 
 
 	[ ] Site map
 
 	* This will require two things: 
-			[ ] Make sure our page design doc reflects the overall lay out of each UI element that will be in place
-			[ ] Make sure that the elements are described in detail with what their purpose is for a user
+			* Make sure our page design doc reflects the overall lay out of each UI element that will be in place
+			* Make sure that the elements are described in detail with what their purpose is for a user
 
 - [ ] Manage users and roles
 
