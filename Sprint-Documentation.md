@@ -203,7 +203,7 @@ Each sprint can be broken down into a few parts:
         -[stub calls are at the top of each page](https://github.com/jaredwelch1/softwareEngFinalProj/commit/63c90e0be50efa0c6c6b9142a6ba43d141db0b5f)
         - pages will continue to update, with functionality being added continuously
 	
-- [ ] Begin organization of UI elements (Geoff)
+- [x] Begin organization of UI elements (Geoff)
 
 	* This will require two things: 
 			
