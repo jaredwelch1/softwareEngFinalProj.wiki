@@ -170,6 +170,10 @@ Each sprint can be broken down into a few parts:
 
 - [ ] insert, update, delete queries (Zach)
 
+    * Link to DML directory with all queries in separate files: [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
+
+    * [relevant commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/08d62a3d3dc6cf5f9c3dea0c1e53450b2a1a3955)
+
 - [x] update directories - Created a DML directory for our query files (Jared)
 
     [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
