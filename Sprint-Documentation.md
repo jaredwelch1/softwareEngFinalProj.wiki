@@ -215,6 +215,8 @@ Each sprint can be broken down into a few parts:
 - [ ] Manage users and roles (Andrew)
 
 	* Create document that outlines what users our system has and their access
+         [Link to Document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint2/UserManagement.md)
+
          [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 		
 	* Maybe begin log in and log out?(reviewed by Geoff)
