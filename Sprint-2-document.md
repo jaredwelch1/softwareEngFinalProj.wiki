@@ -88,7 +88,7 @@ Jared
 	
 - [ ] Begin organization of UI elements 
 
-	[ ] Site map
+	* Site map
 
 	* This will require two things: 
 			* Make sure our page design doc reflects the overall lay out of each UI element that will be in place
