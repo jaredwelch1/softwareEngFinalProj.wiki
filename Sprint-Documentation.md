@@ -197,11 +197,11 @@ Each sprint can be broken down into a few parts:
  
  Branch: https://github.com/jaredwelch1/softwareEngFinalProj/tree/jbwy9b
 
-- [x] Stub calls (in our case, we just need to organize the pages, and create space for the calls that will be used within those pages)
+- [x] Stub calls (in our case, we just need to organize the pages, and create space for the calls that will be used within those pages) (Liz)
 	- [webpages](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/webPages)
         - [commit for adding major page updates](https://github.com/jaredwelch1/softwareEngFinalProj/commit/a6435181eabe8fb4ff268da3e0145495070c1169)
+        -[stub calls are at the top of each page](https://github.com/jaredwelch1/softwareEngFinalProj/commit/63c90e0be50efa0c6c6b9142a6ba43d141db0b5f)
         - pages will continue to update, with functionality being added continuously
-	Liz
 	
 - [ ] Begin organization of UI elements (Geoff)
 
