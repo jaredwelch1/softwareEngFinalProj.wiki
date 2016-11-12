@@ -212,7 +212,7 @@ Each sprint can be broken down into a few parts:
 
         - Make sure that the elements are described in detail with what their purpose is for a user
 
-- [ ] Manage users and roles (Andrew)
+- [x] Manage users and roles (Andrew)
 
 	* Create document that outlines what users our system has and their access
          [Link to Document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint2/UserManagement.md)
