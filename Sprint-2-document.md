@@ -94,11 +94,12 @@ Jared
 		* Make sure our page design doc reflects the overall lay out of each UI element that will be in place
 		* Make sure that the elements are described in detail with what their purpose is for a user
 
-- [ ] Manage users and roles
+- [x] Manage users and roles
 
 	Andrew
 
 	* Create document that outlines what users our system has and their access
+        
 		
 	* Maybe begin log in and log out? Might not need for this sprint
 
