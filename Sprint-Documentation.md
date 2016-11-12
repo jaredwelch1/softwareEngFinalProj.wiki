@@ -211,7 +211,7 @@ Each sprint can be broken down into a few parts:
         - Make sure our page design doc reflects the overall lay out of each UI element that will be in place
 
         - Make sure that the elements are described in detail with what their purpose is for a user
-
+          [link to document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UIElements.md)
 - [x] Manage users and roles (Andrew)
 
 	* Create document that outlines what users our system has and their access
