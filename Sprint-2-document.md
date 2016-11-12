@@ -101,7 +101,7 @@ Jared
 	* Create document that outlines what users our system has and their access
          [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 		
-	* Maybe begin log in and log out? Might not need for this sprint
+	* Maybe begin log in and log out?(reviewed by Geoff)
           [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/82e01cc957ce361dd7696e477657d102c7b6d3a9)
 
 - [x] link to sprint 1 feedback (Jared)
