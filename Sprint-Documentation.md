@@ -248,11 +248,11 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     [merge branch to master](https://github.com/jaredwelch1/softwareEngFinalProj/commit/597e2bd34a8079c22512316f6942c3945fb47f03)
 
-- [ ] Fix ERD
+- [x] Fix ERD
 
     * Need to update User table fields
 
-    * Should double check all that each manifest includes, might need more information in that table
+    * [link to updated ERD](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/sprint1/ERD.png)
 
 - [x] Give access to the page prototypes that were designed in sprint1
 
