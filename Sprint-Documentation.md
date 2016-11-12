@@ -168,11 +168,7 @@ Each sprint can be broken down into a few parts:
 
 ###Sprint 2 Tasks 
 
-- [ ] insert queries (Zach)
-
-- [ ] update queries (Zach)
-
-- [ ] delete queries (Zach)
+- [ ] insert, update, delete queries (Zach)
 
 - [x] update directories - Created a DML directory for our query files (Jared)
 
