@@ -257,6 +257,3 @@ This section is dedicated to the tasks that were inherited from the previous spr
      * We have a wiki page dedicated to discussing our page design, with images embedded within it here:
      
      [Page Design Document](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Page-Design-Document)
-
-
-- [ ] Revisit database design 
