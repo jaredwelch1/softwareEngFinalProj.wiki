@@ -168,7 +168,7 @@ Each sprint can be broken down into a few parts:
 
 ###Sprint 2 Tasks 
 
-- [ ] insert, update, delete queries (Zach)
+- [x] insert, update, delete queries (Zach)
 
     * Link to DML directory with all queries in separate files: [DML Directory](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/DML)
 
