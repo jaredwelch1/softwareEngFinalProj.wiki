@@ -193,9 +193,17 @@ Each sprint can be broken down into a few parts:
 
     [Commit for file upload](https://github.com/jaredwelch1/softwareEngFinalProj/commit/e9114b50e3f63b4a789d5a878a9e881f41ed969e)
 
-- [x] Create individual branch jbwy9b (Jared)
+- [x] Create individual branches
  
- Branch: https://github.com/jaredwelch1/softwareEngFinalProj/tree/jbwy9b
+ [Branch (Jared)](https://github.com/jaredwelch1/softwareEngFinalProj/tree/jbwy9b)
+
+ [Branch (Zach)](https://github.com/jaredwelch1/softwareEngFinalProj/tree/zmd989)
+
+ [Branch (Liz)](https://github.com/jaredwelch1/softwareEngFinalProj/tree/sprint2-erbmt9-UI-development)
+
+ [Branch (Andrew)](https://github.com/jaredwelch1/softwareEngFinalProj/tree/aws52b-branch)
+
+ [Branch (Geoff)](https://github.com/jaredwelch1/softwareEngFinalProj/tree/geoffbranch)
 
 - [x] Stub calls (in our case, we just need to organize the pages, and create space for the calls that will be used within those pages) (Liz)
 	- [webpages](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/webPages)
