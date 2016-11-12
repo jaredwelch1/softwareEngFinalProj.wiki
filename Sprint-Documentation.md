@@ -215,7 +215,8 @@ Each sprint can be broken down into a few parts:
 
 	* Create document that outlines what users our system has and their access
 		
-	* Maybe begin log in and log out? Might not need for this sprint
+	* Maybe begin log in and log out?(reviewed by Geoff)
+          [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/82e01cc957ce361dd7696e477657d102c7b6d3a9)
 
 - [x] link to sprint 1 feedback (Jared)
 
@@ -257,4 +258,3 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 
 - [ ] Revisit database design 
-
