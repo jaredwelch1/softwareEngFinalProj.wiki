@@ -1,6 +1,10 @@
 #Testing the Site
 
-Since the site using mainly web interfacing, unit tests are not really applicable for most of the front end functionality. [This site](https://www.quora.com/How-do-you-write-unit-tests-for-websites) mentions a tool that can create a script for testing a web page, something to explore.
+Since the site using mainly web interfacing, unit tests are not really applicable for most of the front end functionality.
+
+* [JMETER](http://jmeter.apache.org/usermanual/get-started.html)
+
+    This seems like it could be a good option for testing the site. Will explore. 
 
 #Testing the database
 
