@@ -288,3 +288,34 @@ This section is dedicated to the tasks that were inherited from the previous spr
      * We have a wiki page dedicated to discussing our page design, with images embedded within it here:
      
      [Page Design Document](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Page-Design-Document)
+##Sprint 3
+
+###Sprint Kickoff meeting:
+
+###Task List 
+
+- [ ] Testing fix ups (Jared)
+
+- [ ] Allow file uploads (Zach)
+
+- [ ] Get log in working on database (Zach)
+
+- [ ] Get session variables for login working (Geoff)
+
+- [x] link an example manifest for reference (Jared)
+
+    * [Link to example manifest](https://github.com/OCDX/OCDX-Specification/blob/master/manifest(example).json)
+
+- [ ] draft user documentation (Jared)
+
+- [ ] Finish up the temporal logic (Web page diagram) (Liz)
+
+- [ ] clean up styling (Liz)
+
+- [ ] creating account (Andrew)
+
+- [ ] account info page working (Andrew)
+
+###Sprint 3 Backlog Tasks 
+
+- [ ] Fix testing based on feedback from sprint 2
