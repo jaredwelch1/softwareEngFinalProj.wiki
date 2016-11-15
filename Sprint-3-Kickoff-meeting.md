@@ -18,6 +18,10 @@ Meeting:
 
     * Search working 
 
+    * user account page
+
+    * Create account
+
 - Fix style issues
 
 - Make test flow breakdown for working features
@@ -44,4 +48,12 @@ Meeting:
 
 - [ ] Upload an example manifest for reference (Jared)
 
-- [ ] draft user documentation 
+- [ ] draft user documentation (Jared)
+
+- [ ] Finish up the temporal logic (Web page diagram) (Liz)
+
+- [ ] clean up styling (Liz)
+
+- [ ] creating account (Andrew)
+
+- [ ] account info page working (Andrew)
