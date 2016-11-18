@@ -50,7 +50,7 @@ Meeting:
 
 - [ ] draft user documentation (Jared)
 
-- [ ] Finish up the temporal logic (Web page diagram) (Liz)
+- [X] Finish up the temporal logic (Web page diagram) (Liz)
 
 - [ ] clean up styling (Liz)
 
