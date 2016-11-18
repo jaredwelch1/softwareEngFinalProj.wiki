@@ -327,6 +327,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 - [X] Finish up the temporal logic (Web page diagram) (Liz)
     
     * [Current Web Page Mapping](https://github.com/jaredwelch1/softwareEngFinalProj/blob/erbmt9-sprint3-again-dammit/SEFinalFG7.png)
+    * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/ebc37a484525bc0c656ff65447560887af32999a)
 
 - [X] clean up styling (Liz)
     * [Completely updated webpages from 2.0](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f4da5c04f240bf6aebd4c54a329b6c3c39c1abf) Special thanks to Zach for his help
