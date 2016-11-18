@@ -297,7 +297,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ###Task List 
 
-- [ ] Testing fix ups (Jared)
+- [x] Testing fix ups (Jared)
 
     * Add section for our edge case testing plan
 
