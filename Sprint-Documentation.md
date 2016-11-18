@@ -325,6 +325,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
     * [Commit for draft creation](https://github.com/jaredwelch1/softwareEngFinalProj/commit/cedfdaab9978987b832779423f1e0a8f04e85371)
 
 - [ ] Finish up the temporal logic (Web page diagram) (Liz)
+    *[Current Web Page Mapping](https://github.com/jaredwelch1/softwareEngFinalProj/blob/erbmt9-sprint3-again-dammit/SEFinalFG7.png)
 
 - [ ] clean up styling (Liz)
 
