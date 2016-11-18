@@ -317,7 +317,12 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * [Link to example manifest](https://github.com/OCDX/OCDX-Specification/blob/master/manifest(example).json)
 
-- [ ] draft user documentation (Jared)
+- [X] draft user documentation (Jared)
+
+    * [Link to User Documentation Draft]
+(https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
+
+    * [Commit for draft creation](https://github.com/jaredwelch1/softwareEngFinalProj/commit/cedfdaab9978987b832779423f1e0a8f04e85371)
 
 - [ ] Finish up the temporal logic (Web page diagram) (Liz)
 
