@@ -299,6 +299,14 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Testing fix ups (Jared)
 
+    * Add section for our edge case testing plan
+
+    * general fixes from sprint 2 feedback
+
+    [link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/c04cbdeacca9acd61194c75347129c0b2bab4f9a)
+
+    [link to testing page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/testing/testingDoc.md)
+
 - [ ] Allow file uploads (Zach)
 
 - [ ] Get log in working on database (Zach)
