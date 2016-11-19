@@ -343,6 +343,11 @@ This section is dedicated to the tasks that were inherited from the previous spr
 - [x] User forgot password page (Geoff)
    * [Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userResetPW.php)
    * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/a590273a19232f2913c9ddbd30733c19519aa262)
+- [x] Fix styling, add Version 2 code to repo. 
+
+    * [link to v2 code](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/v2.0)
+
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/f17e8a4869f493b0465e84c2d91ffad88707c4e5)
 
 ###Sprint 3 Backlog Tasks 
 
