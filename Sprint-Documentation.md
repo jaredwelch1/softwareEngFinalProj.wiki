@@ -309,7 +309,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Allow file uploads (Zach)
 
- [link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/721c642794f0cd7ccb3fc95907c53dfffe68e32b)
+    *[link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/721c642794f0cd7ccb3fc95907c53dfffe68e32b)
 
 - [x] Get log in working on database (Zach)
 
@@ -319,14 +319,14 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * Password : CS4320FG7
 
-[link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/53e08fa9cf2d5ac737cab2182aca8033ff8fe627)
+    *[link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/53e08fa9cf2d5ac737cab2182aca8033ff8fe627)
 
 - [x] Get session variables for login working (Geoff/Zach)
 
-[link to Geoff commit]
+    *[link to Geoff commit]
 (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/login.php)
 
-[link to Zach commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/554923e787c610fe2b1241b28d63668c55499ee1)
+    *[link to Zach commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/554923e787c610fe2b1241b28d63668c55499ee1)
 
 - [x] link an example manifest for reference (Jared)
 
