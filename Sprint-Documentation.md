@@ -315,7 +315,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * Login at: https://mizzou.tech/v2.0/
 
-    * Username : admin@missoui.edu
+    * Username : admin@missouri.edu
 
     * Password : CS4320FG7
 
