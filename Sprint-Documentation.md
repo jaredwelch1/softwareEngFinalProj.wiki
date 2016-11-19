@@ -311,6 +311,12 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Get log in working on database (Zach)
 
+    * Login at: https://mizzou.tech/v2.0/
+
+    * Username : admin@missoui.edu
+
+    * Password : CS4320FG7
+
 - [ ] Get session variables for login working (Geoff)
 
 - [x] link an example manifest for reference (Jared)
@@ -334,15 +340,23 @@ This section is dedicated to the tasks that were inherited from the previous spr
     * [Web page folder](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/webPages)
 
 - [x] creating account (Andrew)
+
     * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userregistration.php)
+
     * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 
+    * Can only register if logged in for now, will have to update later
+
 - [x] account info page working (Andrew)
+
     Not able to complete before travelling for break. Move into sprint 4 backlog.
 
 - [x] User forgot password page (Geoff)
+
    * [Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userResetPW.php)
+
    * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/a590273a19232f2913c9ddbd30733c19519aa262)
+
 - [x] Fix styling, add Version 2 code to repo. 
 
     * [link to v2 code](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/v2.0)
