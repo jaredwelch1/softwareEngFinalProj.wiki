@@ -307,7 +307,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     [link to testing page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/testing/testingDoc.md)
 
-- [ ] Allow file uploads (Zach)
+- [x] Allow file uploads (Zach) (**BACKLOG**)
 
 - [x] Get log in working on database (Zach)
 
