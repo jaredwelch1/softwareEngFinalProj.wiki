@@ -319,6 +319,8 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Get session variables for login working (Geoff)
 
+[link to code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/login.php)
+
 - [x] link an example manifest for reference (Jared)
 
     * [Link to example manifest](https://github.com/OCDX/OCDX-Specification/blob/master/manifest(example).json)
@@ -337,11 +339,11 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [X] clean up styling (Liz)
     * [Completely updated webpages from 2.0](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f4da5c04f240bf6aebd4c54a329b6c3c39c1abf) Special thanks to Zach for his help
-    * [Web page folder](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/webPages)
+    * [Web page folder](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/v2.0)
 
 - [x] creating account (Andrew)
 
-    * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userregistration.php)
+    * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/userregistration.php)
 
     * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 
@@ -353,7 +355,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] User forgot password page (Geoff)
 
-   * [Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userResetPW.php)
+   * [Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/userResetPW.php)
 
    * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/a590273a19232f2913c9ddbd30733c19519aa262)
 
