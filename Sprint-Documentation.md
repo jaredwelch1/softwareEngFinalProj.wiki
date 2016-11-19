@@ -309,7 +309,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Allow file uploads (Zach)
 
-- [ ] Get log in working on database (Zach)
+- [x] Get log in working on database (Zach)
 
 - [ ] Get session variables for login working (Geoff)
 
@@ -337,7 +337,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
     * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userregistration.php)
     * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 
-- [ ] account info page working (Andrew)
+- [x] account info page working (Andrew)
     Not able to complete before travelling for break. Move into sprint 4 backlog.
 
 - [x] User forgot password page (Geoff)
