@@ -340,6 +340,10 @@ This section is dedicated to the tasks that were inherited from the previous spr
 - [ ] account info page working (Andrew)
     Not able to complete before travelling for break. Move into sprint 4 backlog.
 
+-[x] User forgot password page (Geoff)
+   *[Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userResetPW.php)
+   *[Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/a590273a19232f2913c9ddbd30733c19519aa262)
+
 ###Sprint 3 Backlog Tasks 
 
 - [ ] Fix testing based on feedback from sprint 2
