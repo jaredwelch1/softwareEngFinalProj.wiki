@@ -323,8 +323,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Get session variables for login working (Geoff/Zach)
 
-    * [link to Geoff commit]
-(https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/login.php)
+    * [link to Geoff commit](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/login.php)
 
     * [link to Zach commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/554923e787c610fe2b1241b28d63668c55499ee1)
 
@@ -334,23 +333,25 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [X] draft user documentation (Jared)
 
-    * [Link to User Documentation Draft]
-(https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
+    * [Link to User Documentation Draft](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
 
     * [Commit for draft creation](https://github.com/jaredwelch1/softwareEngFinalProj/commit/cedfdaab9978987b832779423f1e0a8f04e85371)
 
 - [X] Finish up the temporal logic (Web page diagram) (Liz)
     
     * [Current Web Page Mapping](https://github.com/jaredwelch1/softwareEngFinalProj/blob/erbmt9-sprint3-again-dammit/SEFinalFG7.png)
+    
     * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/ebc37a484525bc0c656ff65447560887af32999a)
 
 - [X] clean up styling (Liz)
+    
     * [Completely updated webpages from 2.0](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f4da5c04f240bf6aebd4c54a329b6c3c39c1abf) Special thanks to Zach for his help
+
     * [Web page folder](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/v2.0)
 
 - [x] creating account (Andrew)
 
-    * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/userregistration.php)
+    * [Link to Code](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/userregistration.php)
 
     * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 
@@ -374,4 +375,4 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ###Sprint 3 Backlog Tasks 
 
-- [ ] Fix testing based on feedback from sprint 2
+- [x] Fix testing based on feedback from sprint 2 (see tasks)
