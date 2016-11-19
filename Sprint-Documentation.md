@@ -334,10 +334,11 @@ This section is dedicated to the tasks that were inherited from the previous spr
     * [Web page folder](https://github.com/jaredwelch1/softwareEngFinalProj/tree/master/webPages)
 
 - [x] creating account (Andrew)
-* [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userregistration.php)
-* [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
+    * [Link to Code] (https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/webPages/userregistration.php)
+    * [Commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/dff0db003c33937c946ea60202a00ebdaef56426)
 
 - [ ] account info page working (Andrew)
+    Not able to complete before travelling for break. Move into sprint 4 backlog.
 
 ###Sprint 3 Backlog Tasks 
 
