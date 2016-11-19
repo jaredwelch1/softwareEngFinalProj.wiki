@@ -309,7 +309,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Allow file uploads (Zach)
 
-    *[link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/721c642794f0cd7ccb3fc95907c53dfffe68e32b)
+    * [link to commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/721c642794f0cd7ccb3fc95907c53dfffe68e32b)
 
 - [x] Get log in working on database (Zach)
 
