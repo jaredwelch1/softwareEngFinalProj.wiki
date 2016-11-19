@@ -317,7 +317,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * Password : CS4320FG7
 
-- [ ] Get session variables for login working (Geoff)
+- [x] Get session variables for login working (Geoff)
 
 - [x] link an example manifest for reference (Jared)
 
