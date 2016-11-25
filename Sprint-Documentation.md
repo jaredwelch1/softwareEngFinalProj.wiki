@@ -376,3 +376,36 @@ This section is dedicated to the tasks that were inherited from the previous spr
 ###Sprint 3 Backlog Tasks 
 
 - [x] Fix testing based on feedback from sprint 2 (see tasks)
+
+###Tasks for sprint 4
+
+- [ ] Finish all UI elements 
+
+- [ ] Finish testing for UI elements (Integration tests)
+
+- [ ] Ensure all queries are working and implemented 
+
+- [ ] Test query functionality (integration tests)
+
+- [ ] Finish User Documentation (Jared)
+
+- [ ] Finish Up testing document (Jared)
+
+- [ ] Discuss deployment, and begin working out deployment plan
+
+    * Need a way to create account without logging in
+
+    * Need scripts to fill out an SQL database
+
+    * Need all code to be using relative paths in order to deploy on any server (for example, button should direct to 
+    /pathtopage rather than mizzou.tech/page)
+
+    * Need to test a deployment ourselves
+
+- [ ] Implement deployment plan and document it 
+
+###Sprint 4 backlog tasks:
+
+- [ ] Fix issues from sprint 3 feedback
+
+- [ ] Account information page (Part of UI and Query tasks, but just to be clear so we don't forget)
