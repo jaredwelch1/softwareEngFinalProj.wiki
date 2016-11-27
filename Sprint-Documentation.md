@@ -389,7 +389,11 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Finish User Documentation (Jared)
 
+[Link to user documentation](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
+
 - [ ] Finish Up testing document (Jared)
+
+[link to testing document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/testing/testingDoc.md)
 
 - [ ] Discuss deployment, and begin working out deployment plan
 
