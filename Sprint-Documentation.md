@@ -390,9 +390,12 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 3. Download files after they have been uploaded 
 
-4. Generate a manifest file/upload manifest file
+4. Generate a manifest file/upload manifest file (Liz)
+- [ ] Create form, include searchable terms
+- [ ] Write to file to create basic manifest in JSON format
 
-5. upload manifest and dataset to server
+5. upload manifest and dataset to server (Liz)
+- [ ] Insert files into tables
 
 6. search (Jared)
 
