@@ -418,7 +418,9 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
     * Need to test a deployment ourselves
 
-- [ ] Implement deployment plan and document it 
+- [x] Implement deployment plan and document it (Jared)
+
+    * [Link to README containing deployment instructions](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/README.md)
 
 ###Sprint 4 backlog tasks:
 
