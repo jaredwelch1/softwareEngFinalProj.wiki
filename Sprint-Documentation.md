@@ -379,7 +379,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ###Tasks for sprint 4
 
-- [ ] Finish all UI elements
+- [ ] Finish all functionality
 
 1. View manifest/edit manifest
 
