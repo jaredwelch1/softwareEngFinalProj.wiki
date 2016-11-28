@@ -379,7 +379,17 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ###Tasks for sprint 4
 
-- [ ] Finish all UI elements 
+- [ ] Finish all UI elements
+
+1. View manifest/edit manifest
+
+2. Download files after they have been uploaded 
+
+3. Generate a manifest file/upload manifest file
+
+4. upload manifest and dataset to server
+
+5. search (Jared)
 
 - [ ] Finish testing for UI elements (Integration tests)
 
