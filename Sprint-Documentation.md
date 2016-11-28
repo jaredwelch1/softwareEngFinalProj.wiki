@@ -381,20 +381,20 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Finish all functionality
 
-* [x] Need a way to create account without logging in (Geoff)
+1. Need a way to create account without logging in (Geoff)
        [Link commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4f714b8772a473896e0ec201e56079db902d52b3)
        [Link commit 2](https://github.com/jaredwelch1/softwareEngFinalProj/commit/89011cb504b3a9e9d245b8caad9dd65030337e8e)
 
 
-1. View manifest/edit manifest
+2. View manifest/edit manifest
 
-2. Download files after they have been uploaded 
+3. Download files after they have been uploaded 
 
-3. Generate a manifest file/upload manifest file
+4. Generate a manifest file/upload manifest file
 
-4. upload manifest and dataset to server
+5. upload manifest and dataset to server
 
-5. search (Jared)
+6. search (Jared)
 
 - [ ] Finish testing for UI elements (Integration tests)
 
