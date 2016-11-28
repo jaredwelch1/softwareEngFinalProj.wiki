@@ -397,7 +397,9 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Discuss deployment, and begin working out deployment plan
 
-    * Need a way to create account without logging in
+    * [ X ] Need a way to create account without logging in (Geoff)
+       [Link commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4f714b8772a473896e0ec201e56079db902d52b3)
+       [Link commit 2](https://github.com/jaredwelch1/softwareEngFinalProj/commit/89011cb504b3a9e9d245b8caad9dd65030337e8e)
 
     * Need scripts to fill out an SQL database
 
