@@ -376,9 +376,13 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] Fix testing based on feedback from sprint 2 (see tasks)
 
+##Sprint 4
+
+[meeting details](https://github.com/jaredwelch1/softwareEngFinalProj/wiki/Sprint-4-Meeting)
+
 ###Tasks for sprint 4
 
-- [ ] Need a way to create account without logging in (Geoff)
+- [x] Need a way to create account without logging in (Geoff)
        
 [Link commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4f714b8772a473896e0ec201e56079db902d52b3)
        
@@ -386,7 +390,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] View manifest/edit manifest
 
-- [ ] add feature Download files after they have been uploaded (Geoff)
+- [x] begin feature Download files after they have been uploaded (Geoff)
        * Currently in progress, although not working in it's entirety
        * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/f2be6b1c470b109eb04edd6a592daf1d7c334bad) (geoffbranch commit)
 
@@ -430,4 +434,3 @@ This section is dedicated to the tasks that were inherited from the previous spr
 - [x] Account information page (Part of UI and Query tasks, but just to be clear so we don't forget)(Andrew) 
    
     * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/8d2cf8b2d40b49d520253aeded9e662e58688dcd)
-
