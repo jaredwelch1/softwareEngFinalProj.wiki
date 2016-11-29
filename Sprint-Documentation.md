@@ -388,13 +388,19 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] add feature Download files after they have been uploaded 
 
-- [x] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f6f65602ad43f31dc56ecdee0e7673613591355)
+- [x] add feature Generate a manifest file/upload manifest file ([Liz branch](https://github.com/jaredwelch1/softwareEngFinalProj/tree/erbmt9-sprint4)) 
+    
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
+    
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f6f65602ad43f31dc56ecdee0e7673613591355)
 
     * Create form, include searchable terms
 
     * Write to file to create basic manifest in JSON format
 
-- [x] upload manifest and dataset to server (Liz)
+- [x] upload manifest and dataset to server (Liz) 
+    
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/2b359dc58a9b4ea6fab48d4c15c6ac56df791f91]
 
     * Insert files into tables
 
