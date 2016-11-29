@@ -388,7 +388,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] add feature Download files after they have been uploaded 
 
-- [x] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
+- [x] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/9f6f65602ad43f31dc56ecdee0e7673613591355)
 
     * Create form, include searchable terms
 
