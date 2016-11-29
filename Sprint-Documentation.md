@@ -378,29 +378,31 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 ###Tasks for sprint 4
 
-- [ ] Finish all functionality
+- [ ] Need a way to create account without logging in (Geoff)
+       
+[Link commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4f714b8772a473896e0ec201e56079db902d52b3)
+       
+[Link commit 2](https://github.com/jaredwelch1/softwareEngFinalProj/commit/89011cb504b3a9e9d245b8caad9dd65030337e8e)
 
-1. Need a way to create account without logging in (Geoff)
-       [Link commit 1](https://github.com/jaredwelch1/softwareEngFinalProj/commit/4f714b8772a473896e0ec201e56079db902d52b3)
-       [Link commit 2](https://github.com/jaredwelch1/softwareEngFinalProj/commit/89011cb504b3a9e9d245b8caad9dd65030337e8e)
+- [ ] View manifest/edit manifest
 
+- [ ] add feature Download files after they have been uploaded 
 
-2. View manifest/edit manifest
+- [ ] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
 
-3. Download files after they have been uploaded 
+- Create form, include searchable terms
 
-4. Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
-- [x] Create form, include searchable terms
-- [x] Write to file to create basic manifest in JSON format
+- Write to file to create basic manifest in JSON format
 
-5. upload manifest and dataset to server (Liz)
-- [ ] Insert files into tables
+- [ ] upload manifest and dataset to server (Liz)
 
-6. search (Jared) 
+- Insert files into tables
+
+- [x] search (Jared) 
  
     * [Code for the current search page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/search.php)
 
-- [ ] Finish User Documentation (Jared)
+- [x] Finish User Documentation (Jared)
 
 [Link to user documentation](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
 
