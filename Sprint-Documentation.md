@@ -400,7 +400,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [x] upload manifest and dataset to server (Liz) 
     
-    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/2b359dc58a9b4ea6fab48d4c15c6ac56df791f91]
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/2b359dc58a9b4ea6fab48d4c15c6ac56df791f91)
 
     * Insert files into tables
 
