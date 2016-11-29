@@ -386,7 +386,8 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] View manifest/edit manifest
 
-- [ ] add feature Download files after they have been uploaded 
+- [ ] add feature Download files after they have been uploaded (Geoff)
+       in progress, commits unavailable at this time due to github issues. Will update once fixed.
 
 - [x] add feature Generate a manifest file/upload manifest file ([Liz branch](https://github.com/jaredwelch1/softwareEngFinalProj/tree/erbmt9-sprint4)) 
     
