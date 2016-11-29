@@ -388,15 +388,15 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] add feature Download files after they have been uploaded 
 
-- [ ] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
+- [x] add feature Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
 
-- Create form, include searchable terms
+    * Create form, include searchable terms
 
-- Write to file to create basic manifest in JSON format
+    * Write to file to create basic manifest in JSON format
 
-- [ ] upload manifest and dataset to server (Liz)
+- [x] upload manifest and dataset to server (Liz)
 
-- Insert files into tables
+    * Insert files into tables
 
 - [x] search (Jared) 
  
