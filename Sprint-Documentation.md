@@ -427,4 +427,7 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 - [ ] Fix issues from sprint 3 feedback
 
-- [ ] Account information page (Part of UI and Query tasks, but just to be clear so we don't forget)
+- [x] Account information page (Part of UI and Query tasks, but just to be clear so we don't forget)(Andrew) 
+   
+    * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/8d2cf8b2d40b49d520253aeded9e662e58688dcd)
+
