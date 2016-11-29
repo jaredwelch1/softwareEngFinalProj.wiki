@@ -397,19 +397,15 @@ This section is dedicated to the tasks that were inherited from the previous spr
 5. upload manifest and dataset to server (Liz)
 - [ ] Insert files into tables
 
-6. search (Jared)
-
-- [ ] Finish testing for UI elements (Integration tests)
-
-- [ ] Ensure all queries are working and implemented 
-
-- [ ] Test query functionality (integration tests)
+6. search (Jared) 
+ 
+    * [Code for the current search page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/search.php)
 
 - [ ] Finish User Documentation (Jared)
 
 [Link to user documentation](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/UserDocumentation.md)
 
-- [ ] Finish Up testing document (Jared)
+- [x] Finish Up testing document (Jared)
 
 [link to testing document](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/testing/testingDoc.md)
 
