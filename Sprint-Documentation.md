@@ -390,9 +390,9 @@ This section is dedicated to the tasks that were inherited from the previous spr
 
 3. Download files after they have been uploaded 
 
-4. Generate a manifest file/upload manifest file (Liz)
-- [ ] Create form, include searchable terms
-- [ ] Write to file to create basic manifest in JSON format
+4. Generate a manifest file/upload manifest file (Liz) [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/3938d4a2be74470191a37ff1c718bc1c513a08b2)
+- [x] Create form, include searchable terms
+- [x] Write to file to create basic manifest in JSON format
 
 5. upload manifest and dataset to server (Liz)
 - [ ] Insert files into tables
