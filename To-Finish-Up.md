@@ -13,3 +13,5 @@
     * downloading manifests (wrapped up in second task, but might be separate functionality as a task)
 
 - Update ERD with new Database design
+
+- Add tests for new stuff we complete
