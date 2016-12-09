@@ -4,14 +4,16 @@
 
 - Create a changelog for our next set of features
 
-- Add tests for our new features
+- Add tests for our new features (Jared)
 
 - Add the following features:
 
     * Upload Manifest + Dataset files (Zach)
 
-    * Download files from a manifest
+    * Download files from a manifest (Jared)
 
     * Delete a manifest if you are the owner of it 
 
     * Edit existing manifest information 
+
+- Create a Finalized document with sprint information/ requirements/ changelog/ links to user doc. 
