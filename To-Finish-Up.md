@@ -1,17 +1,17 @@
-#Tasks Remaining
+#Tasks Remaining:
 
-- Finish Presentation slides
+- Update ERD with new data 
 
-- Finish Website
+- Create a changelog for our next set of features
 
-    * upload manifests (files, and manifest file provided OR generated)
+- Add tests for our new features
 
-    * view manifests after download (files available to download, manifest fields visible and able to be edited)
+- Add the following features:
 
-        - This includes redirecting from clicking "view" on a manifest row to this view page
+    * Upload Manifest + Dataset files (Zach)
 
-    * downloading manifests (wrapped up in second task, but might be separate functionality as a task)
+    * Download files from a manifest
 
-- Update ERD with new Database design
+    * Delete a manifest if you are the owner of it 
 
-- Add tests for new stuff we complete
+    * Edit existing manifest information 
