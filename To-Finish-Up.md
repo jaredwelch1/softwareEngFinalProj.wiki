@@ -12,7 +12,7 @@
 
     * Download files from a manifest (Jared)
 
-    * Delete a manifest if you are the owner of it 
+    * Delete a manifest if you are the owner of it (Liz)
 
     * Edit existing manifest information 
 
