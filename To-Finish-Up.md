@@ -1,6 +1,6 @@
 #Tasks Remaining:
 
-- Update ERD with new data 
+- Update ERD with new data (Andrew)
 
 - Create a changelog for our next set of features
 
@@ -14,6 +14,6 @@
 
     * Delete a manifest if you are the owner of it (Liz)
 
-    * Edit existing manifest information 
+    * Edit existing manifest information (Andrew)
 
 - Create a Finalized document with sprint information/ requirements/ changelog/ links to user doc. 
