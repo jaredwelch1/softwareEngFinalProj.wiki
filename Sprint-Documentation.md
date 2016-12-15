@@ -434,3 +434,28 @@ This section is dedicated to the tasks that were inherited from the previous spr
 - [x] Account information page (Part of UI and Query tasks, but just to be clear so we don't forget)(Andrew) 
    
     * [commit](https://github.com/jaredwelch1/softwareEngFinalProj/commit/8d2cf8b2d40b49d520253aeded9e662e58688dcd)
+
+
+###Tasks Remaining (sprint 5):
+
+- Update ERD with new data (Andrew)
+
+- Create a changelog for our next set of features
+
+- Add tests for our new features (Jared)
+
+- Add the following features:
+
+    * Upload Manifest + Dataset files (Zach)
+
+    * Download files from a manifest (Jared)
+ 
+   [link to download page](https://github.com/jaredwelch1/softwareEngFinalProj/blob/master/v2.0/create-edit.php)
+
+
+    * Delete a manifest if you are the owner of it (Liz)
+
+    * Edit existing manifest information (Andrew)
+
+- Create a Finalized document with sprint information/ requirements/ changelog/ links to user doc. 
+
