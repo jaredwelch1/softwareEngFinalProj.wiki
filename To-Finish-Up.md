@@ -2,7 +2,7 @@
 
 - Update ERD with new data (Andrew)
 
-- Create a changelog for our next set of features
+- Create a changelog for our next set of features (Geoff)
 
 - Add tests for our new features (Jared)
 
@@ -10,7 +10,7 @@
 
     * Upload Manifest + Dataset files (Zach)
 
-    * Download Manifest (Geoff)
+    * User friendly UI elements (Geoff)
 
     * Download files from a manifest (Jared)
 
