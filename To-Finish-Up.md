@@ -10,6 +10,8 @@
 
     * Upload Manifest + Dataset files (Zach)
 
+    * Download Manifest (Geoff)
+
     * Download files from a manifest (Jared)
 
     * Delete a manifest if you are the owner of it (Liz)
