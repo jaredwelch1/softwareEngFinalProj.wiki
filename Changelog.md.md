@@ -26,6 +26,8 @@
 
 ###V3.0
 
-- Add ability to uplaod manifest files and dataset files
+- Add ability to upload manifest files and dataset files
 
 - Add ability to download manifest files and dataset files 
+
+- Add Remove/Delete Manifest
